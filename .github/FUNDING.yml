@@ -1,0 +1,3 @@
+# Optional support for this open-source tool (electricity bill for the hosted demo).
+# USDC on Base mainnet: 0x009E0c38Ba4bB50Be3c8142C493d18e14fCE9EE6
+custom: ["https://heartwood-probe-verdict.g7rgjskkw6.workers.dev/"]
